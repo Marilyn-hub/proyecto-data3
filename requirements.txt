@@ -1,0 +1,5 @@
+# Dependencias principales
+streamlit>=1.30.0
+ollama>=0.1.0
+
+
