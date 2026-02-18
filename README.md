@@ -6,19 +6,12 @@ Chatbot inteligente desarrollado con Streamlit y el modelo DeepSeek R1, diseñad
 
 ## ✨ Características Principales
 
-### Implementadas en el Código Mejorado:
+### Implementadas en el Código:
 
 1. **🎨 Tema Oscuro/Claro**
-   - Selector de tema en la barra lateral
-   - Transición suave entre temas
-   - Paleta de colores profesional
 
-2. **💬 Interfaz de Chat Mejorada**
-   - Mensajes con diseño personalizado
-   - Diferenciación visual entre usuario y asistente
-   - Íconos identificadores
-   - Bordes de color según el rol
-
+2. **💬 Interfaz de Chat**
+  
 3. **📊 Estadísticas en Tiempo Real**
    - Contador de mensajes totales
    - Separación por usuario/asistente
@@ -31,10 +24,7 @@ Chatbot inteligente desarrollado con Streamlit y el modelo DeepSeek R1, diseñad
    - Historial de contexto (últimos 10 mensajes)
 
 5. **📱 Diseño Responsivo**
-   - Layout adaptable
-   - Sidebar colapsable
-   - Compatible con diferentes tamaños de pantalla
-
+   
 6. **🎯 Mejores Prácticas de Código**
    - Docstrings en funciones
    - Type hints
@@ -59,7 +49,7 @@ streamlit run chatbot_mejorado.py
 ## 📈 Codigo adaptado para realizar Mejoras en Futuras Versiones
 
 
-## 📊 Métricas para tu Portafolio
+## 📊 Métricas
 
 ### Aspectos a Destacar:
 
