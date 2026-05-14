@@ -4,6 +4,8 @@
 
 Chatbot inteligente desarrollado con Streamlit y el modelo DeepSeek R1, diseñado con una interfaz profesional, moderna y totalmente funcional.
 
+![image_alt](https://github.com/Marilyn-hub/proyecto-data3/blob/537b5ec3a29226903f565876ede999fa5922acc9/chatbot.png)
+
 ## ✨ Características Principales
 
 ### Implementadas en el Código:
